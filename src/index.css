@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-background text-foreground;
+}
+
+/* Custom reusable styles */
+.card {
+  @apply bg-white rounded-xl shadow p-6;
+}
+
+.input {
+  @apply w-full p-3 border rounded-lg outline-none;
+}
+
+.btn {
+  @apply bg-teal-500 text-white px-4 py-2 rounded-lg;
+}
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
