@@ -26,7 +26,7 @@ export default function Alert() {
       const formData = new FormData();
       formData.append("file", file);
 
-      const res = await fetch("http://localhost:4000/api/predict-hypotension", {
+      const res = await fetch(`${process.env.REACT_APP_API_URL}/api/predict-hypotension`, {
         method: "POST",
         body: formData,
       });
