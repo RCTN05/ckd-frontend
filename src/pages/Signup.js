@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
 
-const API = process.env.REACT_APP_API_URL + "/api/auth";
+const API = process.env.REACT_APP_API_URL + "/api";
 
 const ROLE_FIELDS = {
   doctor: [
