@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
 
-const API = process.env.REACT_APP_API_URL + "/api";
+const API = process.env.REACT_APP_API_URL + "/api/auth";
 
 export default function Login() {
   const [form, setForm] = useState({ email: "", password: "" });
